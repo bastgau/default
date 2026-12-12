@@ -582,6 +582,7 @@
   "bastgau/ha-clouding",
   "bastgau/ha-cup-component",
   "bastgau/ha-custom-universal-media-player",
+  "bastgau/ha-kv-store",
   "Basti-Fantasti/permanent-disable-dev-update",
   "Basti-Fantasti/timebutler",
   "batareya16/SwitchbotURCHass",
